@@ -1,0 +1,512 @@
+[2026-11-22 16:09:23,631] INFO: SAVE_BOOKS      | Successfully persisted 15 books.
+[2026-11-22 16:09:23,638] INFO: SAVE_MEMBERS    | Successfully persisted 10 members.
+[2026-11-22 16:09:23,644] INFO: SAVE_ISSUES     | Successfully persisted 15 issue/return records.
+[2026-11-22 16:09:23,742] INFO: SAVE_BOOKS      | Successfully persisted 15 books.
+[2026-11-22 16:09:23,749] INFO: SAVE_MEMBERS    | Successfully persisted 10 members.
+[2026-11-22 16:09:23,755] INFO: SAVE_ISSUES     | Successfully persisted 15 issue/return records.
+[2026-11-22 16:09:23,779] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:09:23,779] INFO: BOOK_ADD        | Added book ID=BK-TEST, Title='Clean Code', Copies=3
+[2026-11-22 16:09:23,782] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:09:23,782] INFO: BOOK_UPDATE     | Updated book ID=BK-TEST
+[2026-11-22 16:09:23,785] INFO: SAVE_BOOKS      | Successfully persisted 0 books.
+[2026-11-22 16:09:23,785] INFO: BOOK_DELETE     | Deleted book ID=BK-TEST, Title='Clean Code'
+[2026-11-22 16:09:23,794] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:09:23,794] INFO: BOOK_ADD        | Added book ID=BK-01, Title='Book 1', Copies=1
+[2026-11-22 16:09:23,798] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:09:23,798] INFO: MEMBER_ADD      | Added member ID=MEM-01, Name='Bob', Tier=Student
+[2026-11-22 16:09:23,801] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:09:23,804] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-22 16:09:23,804] INFO: ISSUE_BOOK      | Issued Book BK-01 to Member MEM-01 (Issue ID: ISS-0001-7986, Due: 2026-12-06)
+[2026-11-22 16:09:23,808] INFO: SAVE_MEMBERS    | Successfully persisted 2 members.
+[2026-11-22 16:09:23,808] INFO: MEMBER_ADD      | Added member ID=MEM-02, Name='Charlie', Tier=Student
+[2026-11-22 16:09:23,812] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:09:23,815] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-22 16:09:23,816] INFO: RETURN_BOOK     | Returned Book BK-01 from Member MEM-01. Overdue: 0 days, Fine: $0.00
+[2026-11-22 16:09:23,829] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:09:23,830] INFO: MEMBER_ADD      | Added member ID=MEM-TEST, Name='Alice Walker', Tier=Student
+[2026-11-22 16:09:23,835] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:09:23,835] INFO: FINE_PAYMENT    | Member MEM-TEST paid $10.00. Balance: $5.00
+[2026-11-22 16:09:23,846] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:09:23,846] INFO: BOOK_ADD        | Added book ID=BK-02, Title='Book 2', Copies=2
+[2026-11-22 16:09:23,849] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:09:23,849] INFO: MEMBER_ADD      | Added member ID=MEM-03, Name='David', Tier=Student
+[2026-11-22 16:09:23,852] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:09:23,855] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-22 16:09:23,855] INFO: ISSUE_BOOK      | Issued Book BK-02 to Member MEM-03 (Issue ID: ISS-0001-8500, Due: 2026-11-12)
+[2026-11-22 16:09:23,858] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:09:23,858] INFO: FINE_ACCRUED    | Member MEM-03 accrued fine $10.00. Total due: $10.00
+[2026-11-22 16:09:23,861] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:09:23,864] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-22 16:09:23,864] INFO: RETURN_BOOK     | Returned Book BK-02 from Member MEM-03. Overdue: 10 days, Fine: $10.00
+[2026-11-22 16:09:23,913] INFO: STORAGE_CORRUPT | Corrupt JSON detected in test_data.json: Expecting property name enclosed in double quotes: line 1 column 3 (char 2). Backed up to corrupted_test_data_20261122_160923.bak.
+[2026-11-22 16:12:23,836] INFO: SAVE_BOOKS      | Successfully persisted 15 books.
+[2026-11-22 16:12:23,842] INFO: SAVE_MEMBERS    | Successfully persisted 10 members.
+[2026-11-22 16:12:23,847] INFO: SAVE_ISSUES     | Successfully persisted 15 issue/return records.
+[2026-11-22 16:12:23,866] INFO: SAVE_BOOKS      | Successfully persisted 15 books.
+[2026-11-22 16:12:23,872] INFO: SAVE_MEMBERS    | Successfully persisted 10 members.
+[2026-11-22 16:12:23,878] INFO: SAVE_ISSUES     | Successfully persisted 15 issue/return records.
+[2026-11-22 16:12:23,900] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:12:23,901] INFO: BOOK_ADD        | Added book ID=BK-TEST, Title='Clean Code', Copies=3
+[2026-11-22 16:12:23,905] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:12:23,905] INFO: BOOK_UPDATE     | Updated book ID=BK-TEST
+[2026-11-22 16:12:23,907] INFO: SAVE_BOOKS      | Successfully persisted 0 books.
+[2026-11-22 16:12:23,907] INFO: BOOK_DELETE     | Deleted book ID=BK-TEST, Title='Clean Code'
+[2026-11-22 16:12:23,915] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:12:23,915] INFO: MEMBER_ADD      | Added member ID=MEM-04, Name='Eve', Tier=Student
+[2026-11-22 16:12:23,917] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:12:23,918] INFO: BOOK_ADD        | Added book ID=BK-04, Title='Book 4', Copies=1
+[2026-11-22 16:12:23,921] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:12:23,923] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-22 16:12:23,923] INFO: ISSUE_BOOK      | Issued Book BK-04 to Member MEM-04 (Issue ID: ISS-0001-9181, Due: 2026-12-02)
+[2026-11-22 16:12:23,933] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:12:23,933] INFO: BOOK_ADD        | Added book ID=BK-01, Title='Book 1', Copies=1
+[2026-11-22 16:12:23,936] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:12:23,936] INFO: MEMBER_ADD      | Added member ID=MEM-01, Name='Bob', Tier=Student
+[2026-11-22 16:12:23,939] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:12:23,941] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-22 16:12:23,942] INFO: ISSUE_BOOK      | Issued Book BK-01 to Member MEM-01 (Issue ID: ISS-0001-9368, Due: 2026-12-06)
+[2026-11-22 16:12:23,945] INFO: SAVE_MEMBERS    | Successfully persisted 2 members.
+[2026-11-22 16:12:23,945] INFO: MEMBER_ADD      | Added member ID=MEM-02, Name='Charlie', Tier=Student
+[2026-11-22 16:12:23,958] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:12:23,959] INFO: MEMBER_ADD      | Added member ID=MEM-TEST, Name='Alice Walker', Tier=Student
+[2026-11-22 16:12:23,961] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:12:23,961] INFO: FINE_PAYMENT    | Member MEM-TEST paid $10.00. Balance: $5.00
+[2026-11-22 16:12:23,971] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:12:23,971] INFO: BOOK_ADD        | Added book ID=BK-02, Title='Book 2', Copies=2
+[2026-11-22 16:12:23,974] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:12:23,974] INFO: MEMBER_ADD      | Added member ID=MEM-03, Name='David', Tier=Student
+[2026-11-22 16:12:23,976] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:12:23,978] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-22 16:12:23,978] INFO: ISSUE_BOOK      | Issued Book BK-02 to Member MEM-03 (Issue ID: ISS-0001-9743, Due: 2026-11-12)
+[2026-11-22 16:12:23,981] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:12:23,981] INFO: FINE_ACCRUED    | Member MEM-03 accrued fine $10.00. Total due: $10.00
+[2026-11-22 16:12:23,983] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:12:23,986] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-22 16:12:23,986] INFO: RETURN_BOOK     | Returned Book BK-02 from Member MEM-03. Overdue: 10 days, Fine: $10.00
+[2026-11-22 16:12:24,004] INFO: STORAGE_CORRUPT | Corrupt JSON detected in test_data.json: Expecting property name enclosed in double quotes: line 1 column 3 (char 2). Backed up to corrupted_test_data_20261122_161224.bak.
+[2026-11-22 16:13:29,494] INFO: SAVE_BOOKS      | Successfully persisted 15 books.
+[2026-11-22 16:13:29,500] INFO: SAVE_MEMBERS    | Successfully persisted 10 members.
+[2026-11-22 16:13:29,506] INFO: SAVE_ISSUES     | Successfully persisted 15 issue/return records.
+[2026-11-22 16:13:29,534] INFO: SAVE_BOOKS      | Successfully persisted 15 books.
+[2026-11-22 16:13:29,540] INFO: SAVE_MEMBERS    | Successfully persisted 10 members.
+[2026-11-22 16:13:29,546] INFO: SAVE_ISSUES     | Successfully persisted 15 issue/return records.
+[2026-11-22 16:13:29,569] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:13:29,570] INFO: BOOK_ADD        | Added book ID=BK-TEST, Title='Clean Code', Copies=3
+[2026-11-22 16:13:29,573] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:13:29,574] INFO: BOOK_UPDATE     | Updated book ID=BK-TEST
+[2026-11-22 16:13:29,576] INFO: SAVE_BOOKS      | Successfully persisted 0 books.
+[2026-11-22 16:13:29,576] INFO: BOOK_DELETE     | Deleted book ID=BK-TEST, Title='Clean Code'
+[2026-11-22 16:13:29,585] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:13:29,585] INFO: MEMBER_ADD      | Added member ID=MEM-04, Name='Eve', Tier=Student
+[2026-11-22 16:13:29,588] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:13:29,588] INFO: BOOK_ADD        | Added book ID=BK-04, Title='Book 4', Copies=1
+[2026-11-22 16:13:29,591] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:13:29,594] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-22 16:13:29,594] INFO: ISSUE_BOOK      | Issued Book BK-04 to Member MEM-04 (Issue ID: ISS-0001-5883, Due: 2026-12-02)
+[2026-11-22 16:13:29,603] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:13:29,604] INFO: BOOK_ADD        | Added book ID=BK-01, Title='Book 1', Copies=1
+[2026-11-22 16:13:29,606] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:13:29,607] INFO: MEMBER_ADD      | Added member ID=MEM-01, Name='Bob', Tier=Student
+[2026-11-22 16:13:29,610] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:13:29,613] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-22 16:13:29,613] INFO: ISSUE_BOOK      | Issued Book BK-01 to Member MEM-01 (Issue ID: ISS-0001-6071, Due: 2026-12-06)
+[2026-11-22 16:13:29,616] INFO: SAVE_MEMBERS    | Successfully persisted 2 members.
+[2026-11-22 16:13:29,616] INFO: MEMBER_ADD      | Added member ID=MEM-02, Name='Charlie', Tier=Student
+[2026-11-22 16:13:29,618] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:13:29,620] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-22 16:13:29,620] INFO: RETURN_BOOK     | Returned Book BK-01 from Member MEM-01. Overdue: 0 days, Fine: $0.00
+[2026-11-22 16:13:29,628] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:13:29,628] INFO: MEMBER_ADD      | Added member ID=MEM-TEST, Name='Alice Walker', Tier=Student
+[2026-11-22 16:13:29,630] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:13:29,630] INFO: FINE_PAYMENT    | Member MEM-TEST paid $10.00. Balance: $5.00
+[2026-11-22 16:13:29,638] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:13:29,638] INFO: BOOK_ADD        | Added book ID=BK-02, Title='Book 2', Copies=2
+[2026-11-22 16:13:29,640] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:13:29,641] INFO: MEMBER_ADD      | Added member ID=MEM-03, Name='David', Tier=Student
+[2026-11-22 16:13:29,643] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:13:29,646] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-22 16:13:29,646] INFO: ISSUE_BOOK      | Issued Book BK-02 to Member MEM-03 (Issue ID: ISS-0001-6411, Due: 2026-11-12)
+[2026-11-22 16:13:29,649] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:13:29,649] INFO: FINE_ACCRUED    | Member MEM-03 accrued fine $10.00. Total due: $10.00
+[2026-11-22 16:13:29,652] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:13:29,654] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-22 16:13:29,655] INFO: RETURN_BOOK     | Returned Book BK-02 from Member MEM-03. Overdue: 10 days, Fine: $10.00
+[2026-11-22 16:13:29,670] INFO: STORAGE_CORRUPT | Corrupt JSON detected in test_data.json: Expecting property name enclosed in double quotes: line 1 column 3 (char 2). Backed up to corrupted_test_data_20261122_161329.bak.
+[2026-11-22 16:16:06,325] INFO: SAVE_BOOKS      | Successfully persisted 15 books.
+[2026-11-22 16:16:06,330] INFO: SAVE_MEMBERS    | Successfully persisted 10 members.
+[2026-11-22 16:16:06,335] INFO: SAVE_ISSUES     | Successfully persisted 15 issue/return records.
+[2026-11-22 16:16:06,354] INFO: SAVE_BOOKS      | Successfully persisted 15 books.
+[2026-11-22 16:16:06,360] INFO: SAVE_MEMBERS    | Successfully persisted 10 members.
+[2026-11-22 16:16:06,366] INFO: SAVE_ISSUES     | Successfully persisted 15 issue/return records.
+[2026-11-22 16:16:06,397] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:16:06,397] INFO: BOOK_ADD        | Added book ID=BK-TEST, Title='Clean Code', Copies=3
+[2026-11-22 16:16:06,399] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:16:06,399] INFO: BOOK_UPDATE     | Updated book ID=BK-TEST
+[2026-11-22 16:16:06,401] INFO: SAVE_BOOKS      | Successfully persisted 0 books.
+[2026-11-22 16:16:06,402] INFO: BOOK_DELETE     | Deleted book ID=BK-TEST, Title='Clean Code'
+[2026-11-22 16:16:06,411] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:16:06,411] INFO: MEMBER_ADD      | Added member ID=MEM-04, Name='Eve', Tier=Student
+[2026-11-22 16:16:06,413] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:16:06,413] INFO: BOOK_ADD        | Added book ID=BK-04, Title='Book 4', Copies=1
+[2026-11-22 16:16:06,415] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:16:06,417] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-22 16:16:06,417] INFO: ISSUE_BOOK      | Issued Book BK-04 to Member MEM-04 (Issue ID: ISS-0001-4139, Due: 2026-12-02)
+[2026-11-22 16:16:06,428] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:16:06,429] INFO: BOOK_ADD        | Added book ID=BK-01, Title='Book 1', Copies=1
+[2026-11-22 16:16:06,433] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:16:06,433] INFO: MEMBER_ADD      | Added member ID=MEM-01, Name='Bob', Tier=Student
+[2026-11-22 16:16:06,436] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:16:06,439] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-22 16:16:06,439] INFO: ISSUE_BOOK      | Issued Book BK-01 to Member MEM-01 (Issue ID: ISS-0001-4332, Due: 2026-12-06)
+[2026-11-22 16:16:06,443] INFO: SAVE_MEMBERS    | Successfully persisted 2 members.
+[2026-11-22 16:16:06,443] INFO: MEMBER_ADD      | Added member ID=MEM-02, Name='Charlie', Tier=Student
+[2026-11-22 16:16:06,445] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:16:06,448] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-22 16:16:06,448] INFO: RETURN_BOOK     | Returned Book BK-01 from Member MEM-01. Overdue: 0 days, Fine: $0.00
+[2026-11-22 16:16:06,458] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:16:06,458] INFO: MEMBER_ADD      | Added member ID=MEM-TEST, Name='Alice Walker', Tier=Student
+[2026-11-22 16:16:06,461] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:16:06,461] INFO: FINE_PAYMENT    | Member MEM-TEST paid $10.00. Balance: $5.00
+[2026-11-22 16:16:06,471] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:16:06,471] INFO: BOOK_ADD        | Added book ID=BK-02, Title='Book 2', Copies=2
+[2026-11-22 16:16:06,473] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:16:06,473] INFO: MEMBER_ADD      | Added member ID=MEM-03, Name='David', Tier=Student
+[2026-11-22 16:16:06,476] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:16:06,479] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-22 16:16:06,479] INFO: ISSUE_BOOK      | Issued Book BK-02 to Member MEM-03 (Issue ID: ISS-0001-4741, Due: 2026-11-12)
+[2026-11-22 16:16:06,482] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:16:06,482] INFO: FINE_ACCRUED    | Member MEM-03 accrued fine $10.00. Total due: $10.00
+[2026-11-22 16:16:06,485] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:16:06,487] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-22 16:16:06,487] INFO: RETURN_BOOK     | Returned Book BK-02 from Member MEM-03. Overdue: 10 days, Fine: $10.00
+[2026-11-22 16:16:06,502] INFO: STORAGE_CORRUPT | Corrupt JSON detected in test_data.json: Expecting property name enclosed in double quotes: line 1 column 3 (char 2). Backed up to corrupted_test_data_20261122_161606.bak.
+[2026-11-22 16:17:58,329] INFO: SAVE_BOOKS      | Successfully persisted 15 books.
+[2026-11-22 16:17:58,336] INFO: SAVE_MEMBERS    | Successfully persisted 10 members.
+[2026-11-22 16:17:58,344] INFO: SAVE_ISSUES     | Successfully persisted 15 issue/return records.
+[2026-11-22 16:17:58,364] INFO: SAVE_BOOKS      | Successfully persisted 15 books.
+[2026-11-22 16:17:58,372] INFO: SAVE_MEMBERS    | Successfully persisted 10 members.
+[2026-11-22 16:17:58,379] INFO: SAVE_ISSUES     | Successfully persisted 15 issue/return records.
+[2026-11-22 16:17:58,408] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:17:58,408] INFO: BOOK_ADD        | Added book ID=BK-TEST, Title='Clean Code', Copies=3
+[2026-11-22 16:17:58,411] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:17:58,411] INFO: BOOK_UPDATE     | Updated book ID=BK-TEST
+[2026-11-22 16:17:58,413] INFO: SAVE_BOOKS      | Successfully persisted 0 books.
+[2026-11-22 16:17:58,414] INFO: BOOK_DELETE     | Deleted book ID=BK-TEST, Title='Clean Code'
+[2026-11-22 16:17:58,428] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:17:58,428] INFO: MEMBER_ADD      | Added member ID=MEM-04, Name='Eve', Tier=Student
+[2026-11-22 16:17:58,431] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:17:58,431] INFO: BOOK_ADD        | Added book ID=BK-04, Title='Book 4', Copies=1
+[2026-11-22 16:17:58,434] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:17:58,438] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-22 16:17:58,438] INFO: ISSUE_BOOK      | Issued Book BK-04 to Member MEM-04 (Issue ID: ISS-0001-4317, Due: 2026-12-02)
+[2026-11-22 16:17:58,448] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:17:58,448] INFO: BOOK_ADD        | Added book ID=BK-01, Title='Book 1', Copies=1
+[2026-11-22 16:17:58,451] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:17:58,451] INFO: MEMBER_ADD      | Added member ID=MEM-01, Name='Bob', Tier=Student
+[2026-11-22 16:17:58,455] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:17:58,457] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-22 16:17:58,457] INFO: ISSUE_BOOK      | Issued Book BK-01 to Member MEM-01 (Issue ID: ISS-0001-4513, Due: 2026-12-06)
+[2026-11-22 16:17:58,460] INFO: SAVE_MEMBERS    | Successfully persisted 2 members.
+[2026-11-22 16:17:58,460] INFO: MEMBER_ADD      | Added member ID=MEM-02, Name='Charlie', Tier=Student
+[2026-11-22 16:17:58,463] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:17:58,467] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-22 16:17:58,467] INFO: RETURN_BOOK     | Returned Book BK-01 from Member MEM-01. Overdue: 0 days, Fine: $0.00
+[2026-11-22 16:17:58,477] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:17:58,477] INFO: MEMBER_ADD      | Added member ID=MEM-TEST, Name='Alice Walker', Tier=Student
+[2026-11-22 16:17:58,479] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:17:58,480] INFO: FINE_PAYMENT    | Member MEM-TEST paid $10.00. Balance: $5.00
+[2026-11-22 16:17:58,493] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:17:58,493] INFO: BOOK_ADD        | Added book ID=BK-02, Title='Book 2', Copies=2
+[2026-11-22 16:17:58,496] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:17:58,496] INFO: MEMBER_ADD      | Added member ID=MEM-03, Name='David', Tier=Student
+[2026-11-22 16:17:58,500] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:17:58,503] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-22 16:17:58,503] INFO: ISSUE_BOOK      | Issued Book BK-02 to Member MEM-03 (Issue ID: ISS-0001-4969, Due: 2026-11-12)
+[2026-11-22 16:17:58,506] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-22 16:17:58,507] INFO: FINE_ACCRUED    | Member MEM-03 accrued fine $10.00. Total due: $10.00
+[2026-11-22 16:17:58,510] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-22 16:17:58,516] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-22 16:17:58,516] INFO: RETURN_BOOK     | Returned Book BK-02 from Member MEM-03. Overdue: 10 days, Fine: $10.00
+[2026-11-22 16:17:58,544] INFO: STORAGE_CORRUPT | Corrupt JSON detected in test_data.json: Expecting property name enclosed in double quotes: line 1 column 3 (char 2). Backed up to corrupted_test_data_20261122_161758.bak.
+[2026-11-22 16:18:36,757] INFO: SAVE_BOOKS      | Successfully persisted 15 books.
+[2026-11-22 16:18:36,762] INFO: SAVE_MEMBERS    | Successfully persisted 10 members.
+[2026-11-22 16:18:36,769] INFO: SAVE_ISSUES     | Successfully persisted 15 issue/return records.
+[2026-11-23 19:59:29,335] INFO: SAVE_BOOKS      | Successfully persisted 15 books.
+[2026-11-23 19:59:29,339] INFO: SAVE_MEMBERS    | Successfully persisted 10 members.
+[2026-11-23 19:59:29,344] INFO: SAVE_ISSUES     | Successfully persisted 15 issue/return records.
+[2026-11-23 19:59:29,370] INFO: SAVE_BOOKS      | Successfully persisted 15 books.
+[2026-11-23 19:59:29,374] INFO: SAVE_MEMBERS    | Successfully persisted 10 members.
+[2026-11-23 19:59:29,379] INFO: SAVE_ISSUES     | Successfully persisted 15 issue/return records.
+[2026-11-23 19:59:29,396] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-23 19:59:29,396] INFO: BOOK_ADD        | Added book ID=BK-TEST, Title='Clean Code', Copies=3
+[2026-11-23 19:59:29,397] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-23 19:59:29,397] INFO: BOOK_UPDATE     | Updated book ID=BK-TEST
+[2026-11-23 19:59:29,399] INFO: SAVE_BOOKS      | Successfully persisted 0 books.
+[2026-11-23 19:59:29,399] INFO: BOOK_DELETE     | Deleted book ID=BK-TEST, Title='Clean Code'
+[2026-11-23 19:59:29,407] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-23 19:59:29,407] INFO: MEMBER_ADD      | Added member ID=MEM-04, Name='Eve', Tier=Student
+[2026-11-23 19:59:29,409] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-23 19:59:29,409] INFO: BOOK_ADD        | Added book ID=BK-04, Title='Book 4', Copies=1
+[2026-11-23 19:59:29,411] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-23 19:59:29,413] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-23 19:59:29,413] INFO: ISSUE_BOOK      | Issued Book BK-04 to Member MEM-04 (Issue ID: ISS-0001-4096, Due: 2026-12-03)
+[2026-11-23 19:59:29,422] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-23 19:59:29,422] INFO: BOOK_ADD        | Added book ID=BK-01, Title='Book 1', Copies=1
+[2026-11-23 19:59:29,424] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-23 19:59:29,424] INFO: MEMBER_ADD      | Added member ID=MEM-01, Name='Bob', Tier=Student
+[2026-11-23 19:59:29,427] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-23 19:59:29,429] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-23 19:59:29,429] INFO: ISSUE_BOOK      | Issued Book BK-01 to Member MEM-01 (Issue ID: ISS-0001-4249, Due: 2026-12-07)
+[2026-11-23 19:59:29,431] INFO: SAVE_MEMBERS    | Successfully persisted 2 members.
+[2026-11-23 19:59:29,432] INFO: MEMBER_ADD      | Added member ID=MEM-02, Name='Charlie', Tier=Student
+[2026-11-23 19:59:29,435] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-23 19:59:29,437] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-23 19:59:29,437] INFO: RETURN_BOOK     | Returned Book BK-01 from Member MEM-01. Overdue: 0 days, Fine: $0.00
+[2026-11-23 19:59:29,445] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-23 19:59:29,445] INFO: MEMBER_ADD      | Added member ID=MEM-TEST, Name='Alice Walker', Tier=Student
+[2026-11-23 19:59:29,447] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-23 19:59:29,447] INFO: FINE_PAYMENT    | Member MEM-TEST paid $10.00. Balance: $5.00
+[2026-11-23 19:59:29,452] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-23 19:59:29,453] INFO: BOOK_ADD        | Added book ID=BK-02, Title='Book 2', Copies=2
+[2026-11-23 19:59:29,454] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-23 19:59:29,455] INFO: MEMBER_ADD      | Added member ID=MEM-03, Name='David', Tier=Student
+[2026-11-23 19:59:29,457] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-23 19:59:29,460] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-23 19:59:29,460] INFO: ISSUE_BOOK      | Issued Book BK-02 to Member MEM-03 (Issue ID: ISS-0001-4552, Due: 2026-11-13)
+[2026-11-23 19:59:29,462] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-23 19:59:29,462] INFO: FINE_ACCRUED    | Member MEM-03 accrued fine $10.00. Total due: $10.00
+[2026-11-23 19:59:29,465] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-23 19:59:29,467] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-23 19:59:29,467] INFO: RETURN_BOOK     | Returned Book BK-02 from Member MEM-03. Overdue: 10 days, Fine: $10.00
+[2026-11-23 19:59:29,511] INFO: STORAGE_CORRUPT | Corrupt JSON detected in test_data.json: Expecting property name enclosed in double quotes: line 1 column 3 (char 2). Backed up to corrupted_test_data_20261123_195929.bak.
+[2026-11-23 19:59:51,153] INFO: SAVE_BOOKS      | Successfully persisted 15 books.
+[2026-11-23 19:59:51,157] INFO: SAVE_MEMBERS    | Successfully persisted 10 members.
+[2026-11-23 19:59:51,161] INFO: SAVE_ISSUES     | Successfully persisted 15 issue/return records.
+[2026-11-25 11:38:14,698] INFO: SAVE_BOOKS      | Successfully persisted 15 books.
+[2026-11-25 11:38:14,702] INFO: SAVE_MEMBERS    | Successfully persisted 10 members.
+[2026-11-25 11:38:14,708] INFO: SAVE_ISSUES     | Successfully persisted 15 issue/return records.
+[2026-11-25 11:38:14,731] INFO: SAVE_BOOKS      | Successfully persisted 15 books.
+[2026-11-25 11:38:14,735] INFO: SAVE_MEMBERS    | Successfully persisted 10 members.
+[2026-11-25 11:38:14,739] INFO: SAVE_ISSUES     | Successfully persisted 15 issue/return records.
+[2026-11-25 11:38:14,753] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 11:38:14,753] INFO: BOOK_ADD        | Added book ID=BK-TEST, Title='Clean Code', Copies=3
+[2026-11-25 11:38:14,755] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 11:38:14,756] INFO: BOOK_UPDATE     | Updated book ID=BK-TEST
+[2026-11-25 11:38:14,758] INFO: SAVE_BOOKS      | Successfully persisted 0 books.
+[2026-11-25 11:38:14,758] INFO: BOOK_DELETE     | Deleted book ID=BK-TEST, Title='Clean Code'
+[2026-11-25 11:38:14,766] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-25 11:38:14,766] INFO: MEMBER_ADD      | Added member ID=MEM-04, Name='Eve', Tier=Student
+[2026-11-25 11:38:14,767] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 11:38:14,768] INFO: BOOK_ADD        | Added book ID=BK-04, Title='Book 4', Copies=1
+[2026-11-25 11:38:14,769] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 11:38:14,771] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-25 11:38:14,771] INFO: ISSUE_BOOK      | Issued Book BK-04 to Member MEM-04 (Issue ID: ISS-0001-7680, Due: 2026-12-05)
+[2026-11-25 11:38:14,779] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 11:38:14,779] INFO: BOOK_ADD        | Added book ID=BK-01, Title='Book 1', Copies=1
+[2026-11-25 11:38:14,781] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-25 11:38:14,781] INFO: MEMBER_ADD      | Added member ID=MEM-01, Name='Bob', Tier=Student
+[2026-11-25 11:38:14,782] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 11:38:14,784] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-25 11:38:14,784] INFO: ISSUE_BOOK      | Issued Book BK-01 to Member MEM-01 (Issue ID: ISS-0001-7812, Due: 2026-12-09)
+[2026-11-25 11:38:14,786] INFO: SAVE_MEMBERS    | Successfully persisted 2 members.
+[2026-11-25 11:38:14,786] INFO: MEMBER_ADD      | Added member ID=MEM-02, Name='Charlie', Tier=Student
+[2026-11-25 11:38:14,788] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 11:38:14,790] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-25 11:38:14,791] INFO: RETURN_BOOK     | Returned Book BK-01 from Member MEM-01. Overdue: 0 days, Fine: $0.00
+[2026-11-25 11:38:14,797] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-25 11:38:14,797] INFO: MEMBER_ADD      | Added member ID=MEM-TEST, Name='Alice Walker', Tier=Student
+[2026-11-25 11:38:14,799] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-25 11:38:14,799] INFO: FINE_PAYMENT    | Member MEM-TEST paid $10.00. Balance: $5.00
+[2026-11-25 11:38:14,807] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 11:38:14,807] INFO: BOOK_ADD        | Added book ID=BK-02, Title='Book 2', Copies=2
+[2026-11-25 11:38:14,808] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-25 11:38:14,809] INFO: MEMBER_ADD      | Added member ID=MEM-03, Name='David', Tier=Student
+[2026-11-25 11:38:14,811] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 11:38:14,813] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-25 11:38:14,813] INFO: ISSUE_BOOK      | Issued Book BK-02 to Member MEM-03 (Issue ID: ISS-0001-8092, Due: 2026-11-15)
+[2026-11-25 11:38:14,816] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 11:38:14,816] INFO: FINE_ACCRUED    | Member MEM-03 accrued fine $10.00. Total due: $10.00
+[2026-11-25 11:38:14,819] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-25 11:38:14,821] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-25 11:38:14,821] INFO: RETURN_BOOK     | Returned Book BK-02 from Member MEM-03. Overdue: 10 days, Fine: $10.00
+[2026-11-25 11:38:14,854] INFO: STORAGE_CORRUPT | Corrupt JSON detected in test_data.json: Expecting property name enclosed in double quotes: line 1 column 3 (char 2). Backed up to corrupted_test_data_20261125_113814.bak.
+[2026-11-25 11:38:34,603] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 11:38:34,603] INFO: BOOK_ADD        | Added book ID=BK-TEST, Title='Test Book', Copies=2
+[2026-11-25 11:38:34,606] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-25 11:38:34,606] INFO: MEMBER_ADD      | Added member ID=MB-TEST, Name='Test Member', Tier=Student
+[2026-11-25 11:38:34,609] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 11:38:34,610] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-25 11:38:34,610] INFO: ISSUE_BOOK      | Issued Book BK-TEST to Member MB-TEST (Issue ID: ISS-0001-6075, Due: 2026-12-09)
+[2026-11-25 11:38:34,612] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-25 11:38:34,618] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 11:38:34,618] INFO: FINE_ACCRUED    | Member MB-TEST accrued fine $5.00. Total due: $5.00
+[2026-11-25 11:38:34,620] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-25 11:38:34,622] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-25 11:38:34,622] INFO: RETURN_BOOK     | Returned Book BK-TEST from Member MB-TEST. Overdue: 5 days, Fine: $5.00
+[2026-11-25 11:39:57,105] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 11:39:57,106] INFO: BOOK_ADD        | Added book ID=BK-TEST, Title='Test Book', Copies=2
+[2026-11-25 11:39:57,107] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-25 11:39:57,107] INFO: MEMBER_ADD      | Added member ID=MB-TEST, Name='Test Member', Tier=Student
+[2026-11-25 11:39:57,110] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 11:39:57,111] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-25 11:39:57,111] INFO: ISSUE_BOOK      | Issued Book BK-TEST to Member MB-TEST (Issue ID: ISS-0001-1085, Due: 2026-12-09)
+[2026-11-25 11:39:57,119] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 11:39:57,119] INFO: FINE_ACCRUED    | Member MB-TEST accrued fine $5.00. Total due: $5.00
+[2026-11-25 11:39:57,121] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-25 11:39:57,123] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-25 11:39:57,123] INFO: RETURN_BOOK     | Returned Book BK-TEST from Member MB-TEST. Overdue: 5 days, Fine: $5.00
+[2026-11-25 11:40:30,873] INFO: SAVE_BOOKS      | Successfully persisted 15 books.
+[2026-11-25 11:40:30,877] INFO: SAVE_MEMBERS    | Successfully persisted 10 members.
+[2026-11-25 11:40:30,881] INFO: SAVE_ISSUES     | Successfully persisted 15 issue/return records.
+[2026-11-25 11:40:30,895] INFO: SAVE_BOOKS      | Successfully persisted 15 books.
+[2026-11-25 11:40:30,901] INFO: SAVE_MEMBERS    | Successfully persisted 10 members.
+[2026-11-25 11:40:30,906] INFO: SAVE_ISSUES     | Successfully persisted 15 issue/return records.
+[2026-11-25 11:40:30,925] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 11:40:30,925] INFO: BOOK_ADD        | Added book ID=BK-TEST, Title='Clean Code', Copies=3
+[2026-11-25 11:40:30,927] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 11:40:30,927] INFO: BOOK_UPDATE     | Updated book ID=BK-TEST
+[2026-11-25 11:40:30,928] INFO: SAVE_BOOKS      | Successfully persisted 0 books.
+[2026-11-25 11:40:30,928] INFO: BOOK_DELETE     | Deleted book ID=BK-TEST, Title='Clean Code'
+[2026-11-25 11:40:30,936] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-25 11:40:30,936] INFO: MEMBER_ADD      | Added member ID=MEM-04, Name='Eve', Tier=Student
+[2026-11-25 11:40:30,938] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 11:40:30,938] INFO: BOOK_ADD        | Added book ID=BK-04, Title='Book 4', Copies=1
+[2026-11-25 11:40:30,939] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 11:40:30,941] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-25 11:40:30,941] INFO: ISSUE_BOOK      | Issued Book BK-04 to Member MEM-04 (Issue ID: ISS-0001-9384, Due: 2026-12-05)
+[2026-11-25 11:40:30,947] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 11:40:30,947] INFO: BOOK_ADD        | Added book ID=BK-01, Title='Book 1', Copies=1
+[2026-11-25 11:40:30,951] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-25 11:40:30,951] INFO: MEMBER_ADD      | Added member ID=MEM-01, Name='Bob', Tier=Student
+[2026-11-25 11:40:30,954] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 11:40:30,957] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-25 11:40:30,957] INFO: ISSUE_BOOK      | Issued Book BK-01 to Member MEM-01 (Issue ID: ISS-0001-9515, Due: 2026-12-09)
+[2026-11-25 11:40:30,959] INFO: SAVE_MEMBERS    | Successfully persisted 2 members.
+[2026-11-25 11:40:30,959] INFO: MEMBER_ADD      | Added member ID=MEM-02, Name='Charlie', Tier=Student
+[2026-11-25 11:40:30,962] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 11:40:30,966] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-25 11:40:30,966] INFO: RETURN_BOOK     | Returned Book BK-01 from Member MEM-01. Overdue: 0 days, Fine: $0.00
+[2026-11-25 11:40:30,975] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-25 11:40:30,975] INFO: MEMBER_ADD      | Added member ID=MEM-TEST, Name='Alice Walker', Tier=Student
+[2026-11-25 11:40:30,977] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-25 11:40:30,978] INFO: FINE_PAYMENT    | Member MEM-TEST paid $10.00. Balance: $5.00
+[2026-11-25 11:40:30,988] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 11:40:30,988] INFO: BOOK_ADD        | Added book ID=BK-02, Title='Book 2', Copies=2
+[2026-11-25 11:40:30,991] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-25 11:40:30,991] INFO: MEMBER_ADD      | Added member ID=MEM-03, Name='David', Tier=Student
+[2026-11-25 11:40:30,993] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 11:40:30,994] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-25 11:40:30,994] INFO: ISSUE_BOOK      | Issued Book BK-02 to Member MEM-03 (Issue ID: ISS-0001-9915, Due: 2026-11-15)
+[2026-11-25 11:40:30,996] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 11:40:30,996] INFO: FINE_ACCRUED    | Member MEM-03 accrued fine $10.00. Total due: $10.00
+[2026-11-25 11:40:30,998] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-25 11:40:31,001] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-25 11:40:31,001] INFO: RETURN_BOOK     | Returned Book BK-02 from Member MEM-03. Overdue: 10 days, Fine: $10.00
+[2026-11-25 11:40:31,011] INFO: STORAGE_CORRUPT | Corrupt JSON detected in test_data.json: Expecting property name enclosed in double quotes: line 1 column 3 (char 2). Backed up to corrupted_test_data_20261125_114031.bak.
+[2026-11-25 18:37:20,223] INFO: SAVE_BOOKS      | Successfully persisted 15 books.
+[2026-11-25 18:37:20,228] INFO: SAVE_MEMBERS    | Successfully persisted 10 members.
+[2026-11-25 18:37:20,234] INFO: SAVE_ISSUES     | Successfully persisted 15 issue/return records.
+[2026-11-25 18:37:20,253] INFO: SAVE_BOOKS      | Successfully persisted 15 books.
+[2026-11-25 18:37:20,259] INFO: SAVE_MEMBERS    | Successfully persisted 10 members.
+[2026-11-25 18:37:20,264] INFO: SAVE_ISSUES     | Successfully persisted 15 issue/return records.
+[2026-11-25 18:37:20,285] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 18:37:20,285] INFO: BOOK_ADD        | Added book ID=BK-TEST, Title='Clean Code', Copies=3
+[2026-11-25 18:37:20,287] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 18:37:20,287] INFO: BOOK_UPDATE     | Updated book ID=BK-TEST
+[2026-11-25 18:37:20,289] INFO: SAVE_BOOKS      | Successfully persisted 0 books.
+[2026-11-25 18:37:20,289] INFO: BOOK_DELETE     | Deleted book ID=BK-TEST, Title='Clean Code'
+[2026-11-25 18:37:20,297] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-25 18:37:20,297] INFO: MEMBER_ADD      | Added member ID=MEM-04, Name='Eve', Tier=Student
+[2026-11-25 18:37:20,299] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 18:37:20,300] INFO: BOOK_ADD        | Added book ID=BK-04, Title='Book 4', Copies=1
+[2026-11-25 18:37:20,303] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 18:37:20,306] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-25 18:37:20,306] INFO: ISSUE_BOOK      | Issued Book BK-04 to Member MEM-04 (Issue ID: ISS-0001-3003, Due: 2026-12-05)
+[2026-11-25 18:37:20,317] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 18:37:20,317] INFO: BOOK_ADD        | Added book ID=BK-01, Title='Book 1', Copies=1
+[2026-11-25 18:37:20,320] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-25 18:37:20,320] INFO: MEMBER_ADD      | Added member ID=MEM-01, Name='Bob', Tier=Student
+[2026-11-25 18:37:20,323] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 18:37:20,326] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-25 18:37:20,326] INFO: ISSUE_BOOK      | Issued Book BK-01 to Member MEM-01 (Issue ID: ISS-0001-3204, Due: 2026-12-09)
+[2026-11-25 18:37:20,328] INFO: SAVE_MEMBERS    | Successfully persisted 2 members.
+[2026-11-25 18:37:20,329] INFO: MEMBER_ADD      | Added member ID=MEM-02, Name='Charlie', Tier=Student
+[2026-11-25 18:37:20,332] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 18:37:20,335] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-25 18:37:20,335] INFO: RETURN_BOOK     | Returned Book BK-01 from Member MEM-01. Overdue: 0 days, Fine: $0.00
+[2026-11-25 18:37:20,343] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-25 18:37:20,343] INFO: MEMBER_ADD      | Added member ID=MEM-TEST, Name='Alice Walker', Tier=Student
+[2026-11-25 18:37:20,345] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-25 18:37:20,345] INFO: FINE_PAYMENT    | Member MEM-TEST paid $10.00. Balance: $5.00
+[2026-11-25 18:37:20,353] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 18:37:20,353] INFO: BOOK_ADD        | Added book ID=BK-02, Title='Book 2', Copies=2
+[2026-11-25 18:37:20,355] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-25 18:37:20,355] INFO: MEMBER_ADD      | Added member ID=MEM-03, Name='David', Tier=Student
+[2026-11-25 18:37:20,358] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 18:37:20,360] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-25 18:37:20,360] INFO: ISSUE_BOOK      | Issued Book BK-02 to Member MEM-03 (Issue ID: ISS-0001-3558, Due: 2026-11-15)
+[2026-11-25 18:37:20,362] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 18:37:20,362] INFO: FINE_ACCRUED    | Member MEM-03 accrued fine $10.00. Total due: $10.00
+[2026-11-25 18:37:20,364] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-25 18:37:20,367] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-25 18:37:20,367] INFO: RETURN_BOOK     | Returned Book BK-02 from Member MEM-03. Overdue: 10 days, Fine: $10.00
+[2026-11-25 18:37:20,408] INFO: STORAGE_CORRUPT | Corrupt JSON detected in test_data.json: Expecting property name enclosed in double quotes: line 1 column 3 (char 2). Backed up to corrupted_test_data_20261125_183720.bak.
+[2026-11-25 18:40:43,618] INFO: SAVE_BOOKS      | Successfully persisted 15 books.
+[2026-11-25 18:40:43,625] INFO: SAVE_MEMBERS    | Successfully persisted 10 members.
+[2026-11-25 18:40:43,632] INFO: SAVE_ISSUES     | Successfully persisted 15 issue/return records.
+[2026-11-25 18:40:43,653] INFO: SAVE_BOOKS      | Successfully persisted 15 books.
+[2026-11-25 18:40:43,662] INFO: SAVE_MEMBERS    | Successfully persisted 10 members.
+[2026-11-25 18:40:43,668] INFO: SAVE_ISSUES     | Successfully persisted 15 issue/return records.
+[2026-11-25 18:40:43,702] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 18:40:43,702] INFO: BOOK_ADD        | Added book ID=BK-TEST, Title='Clean Code', Copies=3
+[2026-11-25 18:40:43,707] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 18:40:43,707] INFO: BOOK_UPDATE     | Updated book ID=BK-TEST
+[2026-11-25 18:40:43,709] INFO: SAVE_BOOKS      | Successfully persisted 0 books.
+[2026-11-25 18:40:43,709] INFO: BOOK_DELETE     | Deleted book ID=BK-TEST, Title='Clean Code'
+[2026-11-25 18:40:43,716] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-25 18:40:43,717] INFO: MEMBER_ADD      | Added member ID=MEM-04, Name='Eve', Tier=Student
+[2026-11-25 18:40:43,719] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 18:40:43,719] INFO: BOOK_ADD        | Added book ID=BK-04, Title='Book 4', Copies=1
+[2026-11-25 18:40:43,724] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 18:40:43,727] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-25 18:40:43,727] INFO: ISSUE_BOOK      | Issued Book BK-04 to Member MEM-04 (Issue ID: ISS-0001-7207, Due: 2026-12-05)
+[2026-11-25 18:40:43,738] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 18:40:43,738] INFO: BOOK_ADD        | Added book ID=BK-01, Title='Book 1', Copies=1
+[2026-11-25 18:40:43,741] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-25 18:40:43,742] INFO: MEMBER_ADD      | Added member ID=MEM-01, Name='Bob', Tier=Student
+[2026-11-25 18:40:43,743] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 18:40:43,746] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-25 18:40:43,746] INFO: ISSUE_BOOK      | Issued Book BK-01 to Member MEM-01 (Issue ID: ISS-0001-7420, Due: 2026-12-09)
+[2026-11-25 18:40:43,749] INFO: SAVE_MEMBERS    | Successfully persisted 2 members.
+[2026-11-25 18:40:43,749] INFO: MEMBER_ADD      | Added member ID=MEM-02, Name='Charlie', Tier=Student
+[2026-11-25 18:40:43,752] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 18:40:43,755] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-25 18:40:43,755] INFO: RETURN_BOOK     | Returned Book BK-01 from Member MEM-01. Overdue: 0 days, Fine: $0.00
+[2026-11-25 18:40:43,765] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-25 18:40:43,765] INFO: MEMBER_ADD      | Added member ID=MEM-TEST, Name='Alice Walker', Tier=Student
+[2026-11-25 18:40:43,768] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-25 18:40:43,769] INFO: FINE_PAYMENT    | Member MEM-TEST paid $10.00. Balance: $5.00
+[2026-11-25 18:40:43,777] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 18:40:43,777] INFO: BOOK_ADD        | Added book ID=BK-02, Title='Book 2', Copies=2
+[2026-11-25 18:40:43,780] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-25 18:40:43,780] INFO: MEMBER_ADD      | Added member ID=MEM-03, Name='David', Tier=Student
+[2026-11-25 18:40:43,782] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 18:40:43,785] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-25 18:40:43,785] INFO: ISSUE_BOOK      | Issued Book BK-02 to Member MEM-03 (Issue ID: ISS-0001-7803, Due: 2026-11-15)
+[2026-11-25 18:40:43,787] INFO: SAVE_BOOKS      | Successfully persisted 1 books.
+[2026-11-25 18:40:43,787] INFO: FINE_ACCRUED    | Member MEM-03 accrued fine $10.00. Total due: $10.00
+[2026-11-25 18:40:43,791] INFO: SAVE_MEMBERS    | Successfully persisted 1 members.
+[2026-11-25 18:40:43,793] INFO: SAVE_ISSUES     | Successfully persisted 1 issue/return records.
+[2026-11-25 18:40:43,793] INFO: RETURN_BOOK     | Returned Book BK-02 from Member MEM-03. Overdue: 10 days, Fine: $10.00
+[2026-11-25 18:40:43,812] INFO: STORAGE_CORRUPT | Corrupt JSON detected in test_data.json: Expecting property name enclosed in double quotes: line 1 column 3 (char 2). Backed up to corrupted_test_data_20261125_184043.bak.
+[2026-11-25 18:40:56,761] INFO: SAVE_BOOKS      | Successfully persisted 15 books.
+[2026-11-25 18:40:56,766] INFO: SAVE_MEMBERS    | Successfully persisted 10 members.
+[2026-11-25 18:40:56,774] INFO: SAVE_ISSUES     | Successfully persisted 15 issue/return records.
+[2026-11-25 18:46:30,322] INFO: SAVE_BOOKS      | Successfully persisted 15 books.
+[2026-11-25 18:46:30,333] INFO: SAVE_MEMBERS    | Successfully persisted 10 members.
+[2026-11-25 18:46:30,345] INFO: SAVE_ISSUES     | Successfully persisted 15 issue/return records.
+[2026-11-26 10:02:17,205] INFO: SAVE_BOOKS      | Successfully persisted 15 books.
+[2026-11-26 10:02:17,224] INFO: SAVE_MEMBERS    | Successfully persisted 10 members.
+[2026-11-26 10:02:17,232] INFO: SAVE_ISSUES     | Successfully persisted 15 issue/return records.
+[2026-12-02 21:48:31,296] INFO: SAVE_ISSUES     | Successfully persisted 15 issue/return records.
+[2026-12-04 13:44:57,519] INFO: SAVE_ISSUES     | Successfully persisted 15 issue/return records.

@@ -1,0 +1,16 @@
+id,isbn,title,author,category,total_copies,available_copies,publisher,publication_year
+BK-101,978-0134685991,Effective Java (3rd Edition),Joshua Bloch,Computer Science,4,2,Addison-Wesley,2018
+BK-102,978-0262033848,Introduction to Algorithms (CLRS),Thomas H. Cormen,Computer Science,5,2,MIT Press,2009
+BK-103,978-1449355730,Learning Python (5th Edition),Mark Lutz,Computer Science,3,1,O'Reilly Media,2013
+BK-104,978-0131103627,The C Programming Language,Brian W. Kernighan,Computer Science,2,2,Prentice Hall,1988
+BK-105,978-0132350884,Clean Code: Agile Software Craft,Robert C. Martin,Computer Science,3,0,Prentice Hall,2008
+BK-106,978-0262035613,Deep Learning,Ian Goodfellow,Data Science & AI,3,1,MIT Press,2016
+BK-107,978-1491957660,Hands-On Machine Learning with Scikit-Learn,Aurélien Géron,Data Science & AI,4,3,O'Reilly Media,2019
+BK-108,978-0471198260,Calculus: Early Transcendentals,Howard Anton,Mathematics,4,3,Wiley,2012
+BK-109,978-0980232714,Linear Algebra and Its Applications,Gilbert Strang,Mathematics,3,2,Wellesley-Cambridge,2016
+BK-110,978-0465024933,The Feynman Lectures on Physics,Richard P. Feynman,Physics,2,1,Basic Books,2011
+BK-111,978-0062316097,Sapiens: A Brief History of Humankind,Yuval Noah Harari,History & Philosophy,4,3,Harper,2015
+BK-112,978-0743273565,The Great Gatsby,F. Scott Fitzgerald,Literature,5,4,Scribner,2004
+BK-113,978-0385504201,The Da Vinci Code,Dan Brown,Literature,3,2,Doubleday,2003
+BK-114,978-0060555665,The Intelligent Investor,Benjamin Graham,Business & Management,3,2,HarperBusiness,2003
+BK-115,978-0131177055,Working Effectively with Legacy Code,Michael Feathers,Computer Science,2,1,Prentice Hall,2004

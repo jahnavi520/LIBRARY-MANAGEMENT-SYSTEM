@@ -1,0 +1,8 @@
+id,isbn,title,author,category,total_copies,publisher,publication_year
+BK-201,978-0132350884,Clean Architecture,Robert C. Martin,Computer Science,3,Prentice Hall,2017
+BK-202,978-0596517748,JavaScript: The Good Parts,Douglas Crockford,Computer Science,2,O'Reilly Media,2008
+BK-203,978-0134494166,Clean Craftsmanship,Robert C. Martin,Computer Science,4,Prentice Hall,2021
+BK-204,978-0201633610,Design Patterns: Elements of Reusable Object-Oriented Software,Erich Gamma,Computer Science,5,Addison-Wesley,1994
+BK-205,INVALID_ISBN_123,Broken ISBN Entry,John Doe,Engineering,2,Unknown Press,2020
+BK-206,978-0131103627,Duplicate Kernighan C,Kernighan,Computer Science,-5,Prentice Hall,2020
+BK-207,978-0321356680,Effective Java 2nd Edition,Joshua Bloch,Computer Science,2,Addison-Wesley,2008

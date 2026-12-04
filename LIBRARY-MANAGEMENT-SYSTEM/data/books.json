@@ -1,0 +1,167 @@
+[
+  {
+    "id": "BK-101",
+    "isbn": "978-0134685991",
+    "title": "Effective Java (3rd Edition)",
+    "author": "Joshua Bloch",
+    "category": "Computer Science",
+    "total_copies": 4,
+    "available_copies": 2,
+    "publisher": "Addison-Wesley",
+    "publication_year": 2018
+  },
+  {
+    "id": "BK-102",
+    "isbn": "978-0262033848",
+    "title": "Introduction to Algorithms (CLRS)",
+    "author": "Thomas H. Cormen",
+    "category": "Computer Science",
+    "total_copies": 5,
+    "available_copies": 2,
+    "publisher": "MIT Press",
+    "publication_year": 2009
+  },
+  {
+    "id": "BK-103",
+    "isbn": "978-1449355730",
+    "title": "Learning Python (5th Edition)",
+    "author": "Mark Lutz",
+    "category": "Computer Science",
+    "total_copies": 3,
+    "available_copies": 1,
+    "publisher": "O'Reilly Media",
+    "publication_year": 2013
+  },
+  {
+    "id": "BK-104",
+    "isbn": "978-0131103627",
+    "title": "The C Programming Language",
+    "author": "Brian W. Kernighan",
+    "category": "Computer Science",
+    "total_copies": 2,
+    "available_copies": 2,
+    "publisher": "Prentice Hall",
+    "publication_year": 1988
+  },
+  {
+    "id": "BK-105",
+    "isbn": "978-0132350884",
+    "title": "Clean Code: Agile Software Craft",
+    "author": "Robert C. Martin",
+    "category": "Computer Science",
+    "total_copies": 3,
+    "available_copies": 0,
+    "publisher": "Prentice Hall",
+    "publication_year": 2008
+  },
+  {
+    "id": "BK-106",
+    "isbn": "978-0262035613",
+    "title": "Deep Learning",
+    "author": "Ian Goodfellow",
+    "category": "Data Science & AI",
+    "total_copies": 3,
+    "available_copies": 1,
+    "publisher": "MIT Press",
+    "publication_year": 2016
+  },
+  {
+    "id": "BK-107",
+    "isbn": "978-1491957660",
+    "title": "Hands-On Machine Learning with Scikit-Learn",
+    "author": "Aurélien Géron",
+    "category": "Data Science & AI",
+    "total_copies": 4,
+    "available_copies": 3,
+    "publisher": "O'Reilly Media",
+    "publication_year": 2019
+  },
+  {
+    "id": "BK-108",
+    "isbn": "978-0471198260",
+    "title": "Calculus: Early Transcendentals",
+    "author": "Howard Anton",
+    "category": "Mathematics",
+    "total_copies": 4,
+    "available_copies": 3,
+    "publisher": "Wiley",
+    "publication_year": 2012
+  },
+  {
+    "id": "BK-109",
+    "isbn": "978-0980232714",
+    "title": "Linear Algebra and Its Applications",
+    "author": "Gilbert Strang",
+    "category": "Mathematics",
+    "total_copies": 3,
+    "available_copies": 2,
+    "publisher": "Wellesley-Cambridge",
+    "publication_year": 2016
+  },
+  {
+    "id": "BK-110",
+    "isbn": "978-0465024933",
+    "title": "The Feynman Lectures on Physics",
+    "author": "Richard P. Feynman",
+    "category": "Physics",
+    "total_copies": 2,
+    "available_copies": 1,
+    "publisher": "Basic Books",
+    "publication_year": 2011
+  },
+  {
+    "id": "BK-111",
+    "isbn": "978-0062316097",
+    "title": "Sapiens: A Brief History of Humankind",
+    "author": "Yuval Noah Harari",
+    "category": "History & Philosophy",
+    "total_copies": 4,
+    "available_copies": 3,
+    "publisher": "Harper",
+    "publication_year": 2015
+  },
+  {
+    "id": "BK-112",
+    "isbn": "978-0743273565",
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "category": "Literature",
+    "total_copies": 5,
+    "available_copies": 4,
+    "publisher": "Scribner",
+    "publication_year": 2004
+  },
+  {
+    "id": "BK-113",
+    "isbn": "978-0385504201",
+    "title": "The Da Vinci Code",
+    "author": "Dan Brown",
+    "category": "Literature",
+    "total_copies": 3,
+    "available_copies": 2,
+    "publisher": "Doubleday",
+    "publication_year": 2003
+  },
+  {
+    "id": "BK-114",
+    "isbn": "978-0060555665",
+    "title": "The Intelligent Investor",
+    "author": "Benjamin Graham",
+    "category": "Business & Management",
+    "total_copies": 3,
+    "available_copies": 2,
+    "publisher": "HarperBusiness",
+    "publication_year": 2003
+  },
+  {
+    "id": "BK-115",
+    "isbn": "978-0131177055",
+    "title": "Working Effectively with Legacy Code",
+    "author": "Michael Feathers",
+    "category": "Computer Science",
+    "total_copies": 2,
+    "available_copies": 1,
+    "publisher": "Prentice Hall",
+    "publication_year": 2004
+  }
+]

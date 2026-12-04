@@ -1,0 +1,16 @@
+id,book_id,member_id,issue_date,due_date,return_date,status,fine_amount,fine_paid,notes
+ISS-0001,BK-101,MEM-101,2026-11-20,2026-12-04,,Active,0.0,False,Course reserve assignment
+ISS-0002,BK-102,MEM-102,2026-11-15,2026-12-15,,Active,0.0,False,Faculty research
+ISS-0003,BK-106,MEM-105,2026-11-22,2026-12-06,,Active,0.0,False,AI capstone project
+ISS-0004,BK-103,MEM-108,2026-11-18,2026-12-02,,Overdue,0.0,False,Python workshop
+ISS-0005,BK-105,MEM-101,2026-11-17,2026-12-01,,Overdue,0.0,False,Clean code reading club
+ISS-0006,BK-105,MEM-103,2026-10-31,2026-11-14,,Overdue,11.0,False,Overdue by 11 days - notification sent
+ISS-0007,BK-105,MEM-107,2026-10-18,2026-11-01,,Overdue,24.0,False,Critical overdue: Account suspended
+ISS-0008,BK-102,MEM-104,2026-10-28,2026-11-18,,Overdue,7.0,False,Staff overdue 7 days
+ISS-0009,BK-101,MEM-105,2026-10-26,2026-11-09,2026-11-07,Returned,0.0,True,"Returned early, excellent condition"
+ISS-0010,BK-107,MEM-106,2026-10-11,2026-11-10,2026-11-13,Returned,3.0,True,"Returned 3 days late, fine paid at desk"
+ISS-0011,BK-108,MEM-101,2026-10-16,2026-10-30,2026-10-29,Returned,0.0,True,Calculus midterm prep
+ISS-0012,BK-111,MEM-110,2026-11-05,2026-11-24,2026-11-24,Returned,0.0,True,Returned on due date
+ISS-0013,BK-114,MEM-109,2026-11-11,2026-11-18,2026-11-20,Returned,2.0,True,"Guest returned 2 days late, paid"
+ISS-0014,BK-102,MEM-103,2026-09-26,2026-10-10,2026-10-10,Returned,0.0,True,Algorithm problem set completed
+ISS-0015,BK-115,MEM-105,2026-11-13,2026-11-27,,Overdue,0.0,False,Refactoring workshop

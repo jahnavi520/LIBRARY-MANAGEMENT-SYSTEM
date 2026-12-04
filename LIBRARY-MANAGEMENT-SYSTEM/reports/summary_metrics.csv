@@ -1,0 +1,15 @@
+domain,metric,value
+Catalog,Total Titles,15
+Catalog,Total Copies,50
+Catalog,Available Copies,29
+Catalog,Borrowed Copies,21
+Catalog,Utilization Rate (%),42.0
+Members,Total Members,10
+Members,Active Members,9
+Members,Suspended Members,1
+Circulation,Total Transactions,15
+Circulation,Active Loans,6
+Circulation,Overdue Loans,3
+Finance,Total Fines Assessed ($),47.0
+Finance,Total Fines Paid ($),5.0
+Finance,Outstanding Fines ($),29.0

@@ -1,0 +1,5 @@
+id,name,email,phone,tier
+MEM-301,Ananya Roy,ananya.roy@campus.edu,+1-555-0301,Student
+MEM-302,Brian Griffin,brian.g@campus.edu,+1-555-0302,Faculty
+MEM-303,Invalid Email User,not-an-email,12345,Student
+MEM-304,Clara Oswald,clara.o@campus.edu,+1-555-0304,Staff

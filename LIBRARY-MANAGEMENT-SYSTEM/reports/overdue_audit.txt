@@ -1,0 +1,14 @@
+================================================================================
+CAMPUSSOLVE LIBRARY - OVERDUE LOAN AUDIT REPORT
+Generated Date: 2026-11-26
+Total Overdue Items: 3
+================================================================================
+
+ISSUE ID         | MEMBER               | BOOK TITLE                | DUE DATE   | DAYS LATE | FINE ($)
+-----------------------------------------------------------------------------------------------
+ISS-0006         | Carlos Rodriguez     | Clean Code: Agile Softw   | 2026-11-14 | 12        | $12.00
+ISS-0007         | Marcus Aurelius Va   | Clean Code: Agile Softw   | 2026-11-01 | 25        | $25.00
+ISS-0008         | Fatima Al-Mansoor    | Introduction to Algorit   | 2026-11-18 | 8         | $8.00
+
+================================================================================
+END OF REPORT
